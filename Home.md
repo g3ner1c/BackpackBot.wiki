@@ -3,3 +3,5 @@ Welcome to the BackpackBot wiki!
 tedt2
 
 git test
+
+commit message test
